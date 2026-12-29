@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Download and verify the Australian vector basemap (about 1 GB).
 
-Run in an empty folder. Rerun in the same folder to resume the pinned release.
+The three Australian data downloaders can share one folder.
+Run this script again in the same folder to resume the pinned release.
 See https://github.com/4wdsec/club-maps for data credits and usage.
 """
 
